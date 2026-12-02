@@ -6,11 +6,11 @@
   "size": 129388951,
   "notes": "Correção crítica no instalador Windows: limpa automaticamente o cache antigo do Next.js (.next/server/route-cache) ao atualizar ou desinstalar, evitando travamento na tela inicial.",
   "beta": {
-    "version": "3.1.3",
-    "page": "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.1.3",
-    "download": "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.1.3/ReframeDesk-Setup-3.1.3.exe",
-    "sha256": "09d1eb5d39ae28e267241f86c26b4cd019cb3804b98a9cac16159029d0a435c6",
-    "size": 129388951,
-    "notes": "Correção crítica no instalador Windows: limpa automaticamente o cache antigo do Next.js (.next/server/route-cache) ao atualizar ou desinstalar, evitando travamento na tela inicial."
+    "version": "3.2.0-beta.1",
+    "page": "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.2.0-beta.1",
+    "download": "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.2.0-beta.1/ReframeDesk-Setup-3.2.0-beta.1.exe",
+    "sha256": "65668b15393401d83c32975fdf434a9cd0883f55b7483ee4fd9241ba2f0ac3d7",
+    "size": 129412684,
+    "notes": "Versão Beta (Early Access): Motor Multi-Modal 100% local de Highlights (telemetria GPMF 200Hz IMU/GPS/Visão + áudio anti-vento + fallback visual), cortes até 1 min (Story ≤ 59,5s), Auto-Resumo em vídeo único (Ideal / 1 / 2 / 3 min), integração de downloads no dock global de Atividades e correções de preview WebGL e UI."
   }
 }
