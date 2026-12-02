@@ -1,16 +1,16 @@
 ﻿{
-  "version": "3.1.1",
-  "page": "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.1.1",
-  "download": "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.1.1/ReframeDesk-Setup-3.1.1.exe",
-  "sha256": "d90b8da68df371531b97d058655ff50336e6cfb34c8f9cb85f4a43e1660cc7f1",
-  "size": 129395425,
-  "notes": "ReframeDesk v3.1.1 (Estável): Instalador atualizado com EULA e Política de Privacidade v3.1.",
+  "version": "3.1.2",
+  "page": "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.1.2",
+  "download": "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.1.2/ReframeDesk-Setup-3.1.2.exe",
+  "sha256": "0a89165419ffa6e77d33773cef5f0d5401d21a4e167c7d395b651b13d30b19c9",
+  "size": 129406401,
+  "notes": "ReframeDesk v3.1.2 (Estável): Domínio oficial www.reframedesk.site / api.reframedesk.site e auto-updater inteligente (reutiliza instalador já baixado).",
   "beta": {
-    "version": "3.1.1",
-    "page": "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.1.1",
-    "download": "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.1.1/ReframeDesk-Setup-3.1.1.exe",
-    "sha256": "d90b8da68df371531b97d058655ff50336e6cfb34c8f9cb85f4a43e1660cc7f1",
-    "size": 129395425,
-    "notes": "ReframeDesk v3.1.1 (Estável): Instalador atualizado com EULA e Política de Privacidade v3.1."
+    "version": "3.1.2",
+    "page": "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.1.2",
+    "download": "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.1.2/ReframeDesk-Setup-3.1.2.exe",
+    "sha256": "0a89165419ffa6e77d33773cef5f0d5401d21a4e167c7d395b651b13d30b19c9",
+    "size": 129406401,
+    "notes": "ReframeDesk v3.1.2 (Estável): Domínio oficial www.reframedesk.site / api.reframedesk.site e auto-updater inteligente (reutiliza instalador já baixado)."
   }
 }
