@@ -1,10 +1,10 @@
 ﻿{
-  "version": "3.1.3",
-  "page": "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.1.3",
-  "download": "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.1.3/ReframeDesk-Setup-3.1.3.exe",
-  "sha256": "09d1eb5d39ae28e267241f86c26b4cd019cb3804b98a9cac16159029d0a435c6",
-  "size": 129388951,
-  "notes": "Correção crítica no instalador Windows: limpa automaticamente o cache antigo do Next.js (.next/server/route-cache) ao atualizar ou desinstalar, evitando travamento na tela inicial.",
+  "version": "3.3.0",
+  "page": "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.3.0",
+  "download": "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.3.0/ReframeDesk-Setup-3.3.0.exe",
+  "sha256": "3cc10287a29bcd304253ce6daa2e96c4db2eb5b0793daa7a23edec516e0678b8",
+  "size": 131217447,
+  "notes": "Pastas Windows por tipo (Videos/Pictures ReframeDesk), Highlights com Silero VAD, biblioteca local ampliada e painel Armazenamento na conta.",
   "beta": {
     "version": "3.2.0-beta.1",
     "page": "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.2.0-beta.1",

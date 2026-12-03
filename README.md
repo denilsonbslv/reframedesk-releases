@@ -4,8 +4,8 @@
   <p><strong>Sua nuvem GoPro, editor Reframe, câmera BLE/USB-C e conversão FFmpeg com GPU direto no Windows.</strong></p>
 
   <p>
-    <a href="https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v2.3.1">
-      <img src="https://img.shields.io/badge/Versão-v2.3.1-3d7cff?style=flat-square" alt="Versão v2.3.1" />
+    <a href="https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.3.0">
+      <img src="https://img.shields.io/badge/Versão-v3.3.0-3d7cff?style=flat-square" alt="Versão v3.3.0" />
     </a>
     <img src="https://img.shields.io/badge/Plataforma-Windows%2010%2F11%20(64--bit)-12151c?style=flat-square" alt="Windows 10/11 64-bit" />
     <a href="https://reframedesk.vercel.app">
@@ -25,19 +25,19 @@ O **ReframeDesk** é um aplicativo desktop nativo para **Windows** (**Tauri v2 +
 
 ---
 
-## Download Oficial (`v2.3.1`)
+## Download Oficial (`v3.3.0`)
 
-- **Página oficial / Landing page:** **[reframedesk.vercel.app](https://reframedesk.vercel.app)**
-- **Instalador direto para Windows (`117,4 MB`):** **[ReframeDesk-Setup-2.3.1.exe](https://github.com/denilsonbslv/reframedesk-releases/releases/download/v2.3.1/ReframeDesk-Setup-2.3.1.exe)**
-- **Notas da versão:** **[GitHub Releases v2.3.1](https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v2.3.1)**
+- **Página oficial / Landing page:** **[www.reframedesk.site](https://www.reframedesk.site)**
+- **Instalador direto para Windows (`125,2 MB`):** **[ReframeDesk-Setup-3.3.0.exe](https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.3.0/ReframeDesk-Setup-3.3.0.exe)**
+- **Notas da versão:** **[GitHub Releases v3.3.0](https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.3.0)**
 - **Verificação de integridade (`SHA-256`):**
   ```text
-  b804cdb1ac6580aeaf97fe414a428d7ce427a5be2fa555eea6c4c92348675ff8
+  3cc10287a29bcd304253ce6daa2e96c4db2eb5b0793daa7a23edec516e0678b8
   ```
 
 ### Como instalar ou atualizar
 
-1. Baixe e execute **`ReframeDesk-Setup-2.3.1.exe`**.
+1. Baixe e execute **`ReframeDesk-Setup-3.3.0.exe`**.
 2. O aplicativo já inclui **Node.js, FFmpeg/FFprobe e WebView2 nativo** (sem necessidade de extensões de navegador).
 3. **Já usa uma versão anterior?** Basta executar o novo instalador por cima da instalação existente — seus dados e preferências permanecem preservados.
 
