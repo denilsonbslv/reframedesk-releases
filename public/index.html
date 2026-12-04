@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>ReframeDesk — Nuvem GoPro, Editor Reframe e Câmera no Windows</title>
+    <title>ReframeDesk — Nuvem GoPro, Editor Reframe e Câmera (Windows e Linux)</title>
     <meta
       name="description"
-      content="ReframeDesk: aplicativo desktop nativo para Windows com biblioteca na nuvem GoPro, editor Reframe, conexão BLE/USB-C com câmera, fila FFmpeg com GPU e privacidade local-first."
+      content="ReframeDesk: aplicativo desktop com biblioteca na nuvem GoPro, editor Reframe, conexão BLE/USB-C com câmera, fila FFmpeg com GPU e privacidade local-first. Windows e Linux (beta)."
     />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="apple-touch-icon" href="/reframedesk-256.png" />
@@ -33,7 +33,7 @@
           />
         </div>
         <h1>ReframeDesk</h1>
-        <p class="kicker">App Desktop Nativo Windows · Tauri v2 · Local-First</p>
+        <p class="kicker">App Desktop · Tauri v2 · Local-First · Windows · Linux (beta)</p>
         <p class="lead">
           Sua biblioteca na nuvem GoPro, editor Reframe, controle de câmera por Bluetooth/USB-C e conversão FFmpeg com aceleração por GPU direto no PC.
         </p>
@@ -42,18 +42,38 @@
       <section class="card card--download" id="download-card" aria-live="polite">
         <div class="download-row">
           <div>
-            <p class="card__label">Versão pública atual</p>
+            <p class="card__label">Versão estável</p>
             <p class="version" id="version">Carregando…</p>
             <p class="notes muted" id="notes"></p>
           </div>
-          <div class="actions">
-            <a class="btn btn--primary" id="download" href="#" hidden>Baixar para Windows</a>
+          <div class="actions actions--stack" id="stable-actions">
+            <a class="btn btn--primary" id="download-win" href="#" hidden>Baixar Windows</a>
             <a class="btn btn--ghost" id="releases" href="#" hidden>Notas da release</a>
           </div>
         </div>
         <p class="file-meta muted" id="file-meta" hidden></p>
         <p class="hint muted">
-          Aplicativo desktop nativo para Windows 10/11 (64-bit) com WebView2 e FFmpeg integrados. Sem extensões de navegador. Conta ReframeDesk + conta GoPro para nuvem.
+          Windows 10/11 (64-bit) com WebView2 e FFmpeg integrados. Sem extensões de navegador. Conta ReframeDesk + conta GoPro para nuvem.
+        </p>
+      </section>
+
+      <section class="card card--download card--beta" id="beta-download-card" hidden aria-live="polite">
+        <div class="download-row">
+          <div>
+            <p class="card__label">Early Access (beta)</p>
+            <p class="version" id="beta-version">—</p>
+            <p class="notes muted" id="beta-notes"></p>
+          </div>
+          <div class="actions actions--stack" id="beta-actions">
+            <a class="btn btn--primary" id="beta-download-win" href="#" hidden>Windows (.exe)</a>
+            <a class="btn btn--accent" id="beta-download-linux" href="#" hidden>Linux x86_64 (.tar.gz)</a>
+            <a class="btn btn--ghost" id="beta-releases" href="#" hidden>Notas no GitHub</a>
+          </div>
+        </div>
+        <p class="file-meta muted" id="beta-meta-win" hidden></p>
+        <p class="file-meta muted" id="beta-meta-linux" hidden></p>
+        <p class="hint muted">
+          <strong>Linux (beta):</strong> pacote portátil — extraia, execute <code>./ReframeDesk</code>. Requer WebKitGTK e dependências listadas no <code>LEIA-ME.txt</code>. Login GoPro e BLE podem variar por distro; relatório de testes é bem-vindo.
         </p>
       </section>
 

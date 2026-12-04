@@ -1,16 +1,21 @@
 ﻿{
-  "version": "3.3.0",
-  "page": "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.3.0",
-  "download": "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.3.0/ReframeDesk-Setup-3.3.0.exe",
-  "sha256": "3cc10287a29bcd304253ce6daa2e96c4db2eb5b0793daa7a23edec516e0678b8",
-  "size": 131217447,
-  "notes": "Pastas Windows por tipo (Videos/Pictures ReframeDesk), Highlights com Silero VAD, biblioteca local ampliada e painel Armazenamento na conta.",
-  "beta": {
-    "version": "3.2.0-beta.1",
-    "page": "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.2.0-beta.1",
-    "download": "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.2.0-beta.1/ReframeDesk-Setup-3.2.0-beta.1.exe",
-    "sha256": "65668b15393401d83c32975fdf434a9cd0883f55b7483ee4fd9241ba2f0ac3d7",
-    "size": 129412684,
-    "notes": "Versão Beta (Early Access): Motor Multi-Modal 100% local de Highlights (telemetria GPMF 200Hz IMU/GPS/Visão + áudio anti-vento + fallback visual), cortes até 1 min (Story ≤ 59,5s), Auto-Resumo em vídeo único (Ideal / 1 / 2 / 3 min), integração de downloads no dock global de Atividades e correções de preview WebGL e UI."
-  }
+    "version":  "3.3.0",
+    "page":  "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.3.0",
+    "download":  "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.3.0/ReframeDesk-Setup-3.3.0.exe",
+    "sha256":  "3cc10287a29bcd304253ce6daa2e96c4db2eb5b0793daa7a23edec516e0678b8",
+    "size":  131217447,
+    "notes":  "Pastas Windows por tipo (Videos/Pictures ReframeDesk), Highlights com Silero VAD, biblioteca local ampliada e painel Armazenamento na conta.",
+    "beta":  {
+                 "version":  "3.3.1-beta.2",
+                 "page":  "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.3.1-beta.2",
+                 "download":  "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.3.1-beta.2/ReframeDesk-Setup-3.3.1-beta.2.exe",
+                 "sha256":  "09a38a8d483ae032791a6c5db854a8ab71710efed8a092da876235005a431109",
+                 "size":  131210709,
+                 "notes":  "Early Access: biblioteca nuvem (selecao na busca), port Linux x86_64 beta e ajustes multiplataforma.",
+                 "linux":  {
+                               "download":  "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.3.1-beta.2/ReframeDesk-linux-3.3.1-beta.2-x86_64.tar.gz",
+                               "sha256":  "f92da7eca8853b73ce90b726ff587f7faad3e31fd0252a003a41e45971b88e16",
+                               "size":  135044737
+                           }
+             }
 }

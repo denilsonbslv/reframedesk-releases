@@ -124,6 +124,11 @@ h1 {
   margin: 0 auto 1.25rem;
 }
 
+.card--beta {
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--border));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
 .download-row {
   display: flex;
   flex-wrap: wrap;
@@ -302,6 +307,18 @@ h1 {
   gap: 0.55rem;
 }
 
+.actions--stack {
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 12.5rem;
+}
+
+@media (min-width: 520px) {
+  .actions--stack {
+    align-items: flex-end;
+  }
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -337,6 +354,15 @@ h1 {
 
 .btn--ghost:hover {
   border-color: var(--muted);
+}
+
+.btn--accent {
+  background: color-mix(in srgb, var(--green) 88%, #000);
+  color: #fff;
+}
+
+.btn--accent:hover {
+  background: var(--green);
 }
 
 .foot {
