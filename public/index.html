@@ -40,40 +40,52 @@
       </header>
 
       <section class="card card--download" id="download-card" aria-live="polite">
+        <p class="card__label">Versão estável</p>
         <div class="download-row">
-          <div>
-            <p class="card__label">Versão estável</p>
+          <div class="download-info">
             <p class="version" id="version">Carregando…</p>
             <p class="notes muted" id="notes"></p>
           </div>
-          <div class="actions actions--stack" id="stable-actions">
-            <a class="btn btn--primary" id="download-win" href="#" hidden>Baixar Windows</a>
-            <a class="btn btn--ghost" id="releases" href="#" hidden>Notas da release</a>
+          <div class="download-actions" id="stable-actions">
+            <a class="btn btn--primary btn--block" id="download-win" href="#" hidden>Baixar Windows</a>
+            <a class="btn btn--ghost btn--block" id="releases" href="#" hidden>Notas da release</a>
           </div>
         </div>
-        <p class="file-meta muted" id="file-meta" hidden></p>
+        <details class="verify" id="stable-verify" hidden>
+          <summary class="verify__summary">Verificar integridade do instalador</summary>
+          <dl class="verify__dl" id="stable-verify-body"></dl>
+        </details>
         <p class="hint muted">
-          Windows 10/11 (64-bit) com WebView2 e FFmpeg integrados. Sem extensões de navegador. Conta ReframeDesk + conta GoPro para nuvem.
+          Windows 10/11 (64-bit) com WebView2 e FFmpeg integrados. Conta ReframeDesk + conta GoPro para nuvem.
         </p>
       </section>
 
       <section class="card card--download card--beta" id="beta-download-card" hidden aria-live="polite">
+        <div class="download-card__head">
+          <p class="card__label">Early Access (beta)</p>
+          <span class="tag tag--green">Pro Vitalício · opt-in no app</span>
+        </div>
         <div class="download-row">
-          <div>
-            <p class="card__label">Early Access (beta)</p>
+          <div class="download-info">
             <p class="version" id="beta-version">—</p>
             <p class="notes muted" id="beta-notes"></p>
           </div>
-          <div class="actions actions--stack" id="beta-actions">
-            <a class="btn btn--primary" id="beta-download-win" href="#" hidden>Windows (.exe)</a>
-            <a class="btn btn--accent" id="beta-download-linux" href="#" hidden>Linux x86_64 (.tar.gz)</a>
-            <a class="btn btn--ghost" id="beta-releases" href="#" hidden>Notas no GitHub</a>
+          <div class="download-actions" id="beta-actions">
+            <a class="btn btn--primary btn--block" id="beta-download-win" href="#" hidden>Windows (.exe)</a>
+            <a class="btn btn--accent btn--block" id="beta-download-linux" href="#" hidden>Linux x86_64 (.tar.gz)</a>
+            <a class="btn btn--ghost btn--block" id="beta-releases" href="#" hidden>Notas no GitHub</a>
           </div>
         </div>
-        <p class="file-meta muted" id="beta-meta-win" hidden></p>
-        <p class="file-meta muted" id="beta-meta-linux" hidden></p>
+        <details class="verify" id="beta-verify-win" hidden>
+          <summary class="verify__summary">Windows — checksum</summary>
+          <dl class="verify__dl" id="beta-verify-win-body"></dl>
+        </details>
+        <details class="verify" id="beta-verify-linux" hidden>
+          <summary class="verify__summary">Linux — checksum</summary>
+          <dl class="verify__dl" id="beta-verify-linux-body"></dl>
+        </details>
         <p class="hint muted">
-          <strong>Linux (beta):</strong> pacote portátil — extraia, execute <code>./ReframeDesk</code>. Requer WebKitGTK e dependências listadas no <code>LEIA-ME.txt</code>. Login GoPro e BLE podem variar por distro; relatório de testes é bem-vindo.
+          Builds antecipados para testes (inclui <strong>Linux portátil</strong>): extraia o <code>.tar.gz</code> e execute <code>./ReframeDesk</code> (ver <code>LEIA-ME.txt</code>). No app, ative <code>Conta → Canal Beta</code> se for Pro Vitalício.
         </p>
       </section>
 
@@ -142,7 +154,7 @@
         </div>
       </section>
 
-      <section class="section">
+      <section class="section" id="planos">
         <h2 class="section__title">Planos e Assinatura</h2>
         <p class="section__sub muted">
           Novos computadores elegíveis recebem <strong>7 dias grátis de ReframeDesk Pro</strong> após confirmar o e-mail (sem necessidade de cartão).

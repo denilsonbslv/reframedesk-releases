@@ -129,12 +129,98 @@ h1 {
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 12%, transparent);
 }
 
-.download-row {
+.download-card__head {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.download-card__head .card__label {
+  margin: 0;
+}
+
+.download-row {
+  display: grid;
   gap: 1rem;
+  align-items: start;
+}
+
+.download-info {
+  min-width: 0;
+}
+
+.download-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  width: 100%;
+}
+
+.btn--block {
+  width: 100%;
+  text-align: center;
+  white-space: normal;
+  line-height: 1.25;
+  min-height: 2.75rem;
+}
+
+@media (min-width: 640px) {
+  .download-row {
+    grid-template-columns: 1fr minmax(12.5rem, 14.5rem);
+    gap: 1.25rem;
+  }
+
+  .download-actions {
+    align-self: center;
+  }
+}
+
+.verify {
+  margin: 0.85rem 0 0;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.2);
+  font-size: 0.82rem;
+}
+
+.verify__summary {
+  cursor: pointer;
+  color: var(--muted);
+  font-weight: 500;
+  list-style-position: outside;
+}
+
+.verify__summary:hover {
+  color: var(--text);
+}
+
+.verify__dl {
+  margin: 0.65rem 0 0;
+  display: grid;
+  gap: 0.35rem 0.75rem;
+  grid-template-columns: auto 1fr;
+}
+
+.verify__dl dt {
+  margin: 0;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.verify__dl dd {
+  margin: 0;
+  word-break: break-word;
+}
+
+.verify__hash {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.72rem;
+  line-height: 1.45;
+  word-break: break-all;
 }
 
 .card--flat {
@@ -294,31 +380,6 @@ h1 {
   margin: 0;
 }
 
-.file-meta {
-  margin: 0.75rem 0 0;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: 0.76rem;
-  word-break: break-all;
-}
-
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.55rem;
-}
-
-.actions--stack {
-  flex-direction: column;
-  align-items: stretch;
-  min-width: 12.5rem;
-}
-
-@media (min-width: 520px) {
-  .actions--stack {
-    align-items: flex-end;
-  }
-}
-
 .btn {
   display: inline-flex;
   align-items: center;
@@ -329,7 +390,6 @@ h1 {
   font-size: 0.9rem;
   text-decoration: none;
   border: 1px solid transparent;
-  white-space: nowrap;
 }
 
 .btn--primary {
@@ -363,6 +423,11 @@ h1 {
 
 .btn--accent:hover {
   background: var(--green);
+}
+
+.btn--accent:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
 }
 
 .foot {

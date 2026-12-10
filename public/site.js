@@ -1,17 +1,45 @@
-function formatFileMeta(downloadUrl, size, sha256) {
-  const parts = [];
-  if (downloadUrl) {
-    const filename = String(downloadUrl).split("/").pop();
-    if (filename) parts.push(filename);
+function filenameFromUrl(downloadUrl) {
+  if (!downloadUrl) return "";
+  return String(downloadUrl).split("/").pop() || "";
+}
+
+function formatSizeMb(size) {
+  if (typeof size !== "number" || size <= 0) return "";
+  return `${(size / (1024 * 1024)).toFixed(1).replace(".", ",")} MB`;
+}
+
+function fillVerifyDl(dlEl, downloadUrl, size, sha256) {
+  if (!dlEl) return false;
+  dlEl.replaceChildren();
+  const file = filenameFromUrl(downloadUrl);
+  const mb = formatSizeMb(size);
+  const hash = typeof sha256 === "string" ? sha256.trim() : "";
+
+  if (!file && !mb && !hash) return false;
+
+  if (file) {
+    const dt = document.createElement("dt");
+    dt.textContent = "Arquivo";
+    const dd = document.createElement("dd");
+    dd.textContent = file;
+    dlEl.append(dt, dd);
   }
-  if (typeof size === "number" && size > 0) {
-    const mb = (size / (1024 * 1024)).toFixed(1).replace(".", ",");
-    parts.push(`${mb} MB`);
+  if (mb) {
+    const dt = document.createElement("dt");
+    dt.textContent = "Tamanho";
+    const dd = document.createElement("dd");
+    dd.textContent = mb;
+    dlEl.append(dt, dd);
   }
-  if (typeof sha256 === "string" && sha256.trim()) {
-    parts.push(`SHA-256: ${sha256.trim()}`);
+  if (hash) {
+    const dt = document.createElement("dt");
+    dt.textContent = "SHA-256";
+    const dd = document.createElement("dd");
+    dd.className = "verify__hash";
+    dd.textContent = hash;
+    dlEl.append(dt, dd);
   }
-  return parts.join(" · ");
+  return true;
 }
 
 function wireStableDownload(data) {
@@ -19,14 +47,17 @@ function wireStableDownload(data) {
   const notesEl = document.getElementById("notes");
   const downloadWinEl = document.getElementById("download-win");
   const releasesEl = document.getElementById("releases");
-  const metaEl = document.getElementById("file-meta");
+  const verify = document.getElementById("stable-verify");
+  const verifyBody = document.getElementById("stable-verify-body");
 
   const rawVer = String(data.version || "—").replace(/^v/i, "");
   versionEl.textContent = `v${rawVer}`;
 
   if (data.notes) {
     notesEl.textContent = data.notes;
+    notesEl.hidden = false;
   } else {
+    notesEl.textContent = "";
     notesEl.hidden = true;
   }
 
@@ -50,33 +81,34 @@ function wireStableDownload(data) {
     releasesEl.hidden = false;
   }
 
-  if (metaEl && (data.size || data.sha256)) {
-    const text = formatFileMeta(download, data.size, data.sha256);
-    if (text) {
-      metaEl.textContent = text;
-      metaEl.hidden = false;
-    }
+  if (verify && fillVerifyDl(verifyBody, download, data.size, data.sha256)) {
+    verify.hidden = false;
   }
 }
 
 function wireBetaDownload(beta) {
   const card = document.getElementById("beta-download-card");
-  if (!beta || !beta.version) return;
+  if (!card || !beta || !beta.version) return;
 
   const rawVer = String(beta.version).replace(/^v/i, "");
-  document.getElementById("beta-version").textContent = `v${rawVer}`;
+  const verEl = document.getElementById("beta-version");
+  if (verEl) verEl.textContent = `v${rawVer}`;
 
   const notesEl = document.getElementById("beta-notes");
-  if (beta.notes) {
-    notesEl.textContent = beta.notes;
-  } else {
-    notesEl.hidden = true;
+  if (notesEl) {
+    if (beta.notes) {
+      notesEl.textContent = beta.notes;
+      notesEl.hidden = false;
+    } else {
+      notesEl.textContent = "";
+      notesEl.hidden = true;
+    }
   }
 
   const page = beta.page || beta.url;
   const winDownload = beta.download;
   const winBtn = document.getElementById("beta-download-win");
-  if (winDownload) {
+  if (winBtn && winDownload) {
     winBtn.href = winDownload;
     winBtn.textContent = `Windows v${rawVer} (.exe)`;
     winBtn.hidden = false;
@@ -84,31 +116,28 @@ function wireBetaDownload(beta) {
 
   const linux = beta.linux;
   const linuxBtn = document.getElementById("beta-download-linux");
-  const linuxMeta = document.getElementById("beta-meta-linux");
-  if (linux && linux.download) {
+  if (linuxBtn && linux && linux.download) {
     linuxBtn.href = linux.download;
     linuxBtn.textContent = `Linux v${rawVer} (.tar.gz)`;
     linuxBtn.hidden = false;
-    const linuxText = formatFileMeta(linux.download, linux.size, linux.sha256);
-    if (linuxText) {
-      linuxMeta.textContent = linuxText;
-      linuxMeta.hidden = false;
-    }
   }
 
   const releasesEl = document.getElementById("beta-releases");
-  if (page) {
+  if (releasesEl && page) {
     releasesEl.href = page;
     releasesEl.hidden = false;
   }
 
-  const winMeta = document.getElementById("beta-meta-win");
-  if (winDownload && (beta.size || beta.sha256)) {
-    const text = formatFileMeta(winDownload, beta.size, beta.sha256);
-    if (text) {
-      winMeta.textContent = text;
-      winMeta.hidden = false;
-    }
+  const verifyWin = document.getElementById("beta-verify-win");
+  const verifyWinBody = document.getElementById("beta-verify-win-body");
+  if (verifyWin && fillVerifyDl(verifyWinBody, winDownload, beta.size, beta.sha256)) {
+    verifyWin.hidden = false;
+  }
+
+  const verifyLinux = document.getElementById("beta-verify-linux");
+  const verifyLinuxBody = document.getElementById("beta-verify-linux-body");
+  if (verifyLinux && linux && fillVerifyDl(verifyLinuxBody, linux.download, linux.size, linux.sha256)) {
+    verifyLinux.hidden = false;
   }
 
   card.hidden = false;
@@ -128,6 +157,7 @@ async function loadManifest() {
     versionEl.textContent = "Indisponível";
     notesEl.textContent =
       "Não foi possível ler latest.json. Use o link de releases no GitHub.";
+    notesEl.hidden = false;
   }
 }
 
