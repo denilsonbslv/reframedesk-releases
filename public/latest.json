@@ -1,8 +1,21 @@
 ﻿{
-    "version":  "3.3.1",
-    "page":  "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.3.1",
-    "download":  "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.3.1/ReframeDesk-Setup-3.3.1.exe",
-    "sha256":  "46cb2d6125f7aa7eaef1425cb0ebb75434bfef5f354a4a1409ba82e2deaf22d5",
-    "size":  195485057,
-    "notes":  "ReframeDesk 3.3.1 estavel"
+  "version": "3.3.1",
+  "page": "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.3.1",
+  "download": "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.3.1/ReframeDesk-Setup-3.3.1.exe",
+  "sha256": "46cb2d6125f7aa7eaef1425cb0ebb75434bfef5f354a4a1409ba82e2deaf22d5",
+  "size": 195485057,
+  "notes": "Pre-visualizacao do resumo unico, trim UX, links externos GoPro e leitura segura de JSON na conta/licenca.",
+  "beta": {
+    "version": "3.3.1-beta.2",
+    "page": "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.3.1-beta.2",
+    "download": "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.3.1-beta.2/ReframeDesk-Setup-3.3.1-beta.2.exe",
+    "sha256": "09a38a8d483ae032791a6c5db854a8ab71710efed8a092da876235005a431109",
+    "size": 131210709,
+    "notes": "Early Access: biblioteca nuvem (selecao na busca), port Linux x86_64 beta e ajustes multiplataforma.",
+    "linux": {
+      "download": "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.3.1-beta.2/ReframeDesk-linux-3.3.1-beta.2-x86_64.tar.gz",
+      "sha256": "f92da7eca8853b73ce90b726ff587f7faad3e31fd0252a003a41e45971b88e16",
+      "size": 135044737
+    }
+  }
 }
