@@ -1,8 +1,8 @@
 ﻿{
-    "version":  "3.3.2",
-    "page":  "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.3.2",
-    "download":  "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.3.2/ReframeDesk-Setup-3.3.2.exe",
-    "sha256":  "b699613ca4c98c3c5a53f0a084ff1ad45b6e4cf927ada3c3673761b9991b965b",
-    "size":  195516201,
-    "notes":  "Montagem segmentada GPU, proxy 720p sob demanda, bitrate Reels/YouTube e docs main/personal."
+    "version":  "3.3.3",
+    "page":  "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.3.3",
+    "download":  "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.3.3/ReframeDesk-Setup-3.3.3.exe",
+    "sha256":  "58edd6a56824d74bf4ccafdd757d3e5ea56c7ffa6facbaf97a01e64262d9cb47",
+    "size":  197073533,
+    "notes":  "Autorotate vertical em D3D11VA, paridade SuperView/HyperView 4K, remoção de pastas no Local/SD e contexto de conta ReframeDesk."
 }
