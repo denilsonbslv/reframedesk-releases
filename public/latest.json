@@ -1,8 +1,8 @@
 ﻿{
-    "version":  "3.3.3",
-    "page":  "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.3.3",
-    "download":  "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.3.3/ReframeDesk-Setup-3.3.3.exe",
-    "sha256":  "58edd6a56824d74bf4ccafdd757d3e5ea56c7ffa6facbaf97a01e64262d9cb47",
-    "size":  197073533,
-    "notes":  "Autorotate vertical em D3D11VA, paridade SuperView/HyperView 4K, remoção de pastas no Local/SD e contexto de conta ReframeDesk."
+    "version":  "3.3.4",
+    "page":  "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.3.4",
+    "download":  "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.3.4/ReframeDesk-Setup-3.3.4.exe",
+    "sha256":  "8c62a4d4e4ead265948c8b7473581c5f985947461ac2ddc894d86debc605bfc5",
+    "size":  195509749,
+    "notes":  "Processamento incremental de áudio, dual-track, diagnóstico de cobertura, robustez do empacotamento Windows e novas suítes gerais de integridade."
 }
