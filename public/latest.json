@@ -1,8 +1,8 @@
 ﻿{
-    "version":  "3.3.4",
-    "page":  "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.3.4",
-    "download":  "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.3.4/ReframeDesk-Setup-3.3.4.exe",
-    "sha256":  "8c62a4d4e4ead265948c8b7473581c5f985947461ac2ddc894d86debc605bfc5",
-    "size":  195509749,
-    "notes":  "Processamento incremental de áudio, dual-track, diagnóstico de cobertura, robustez do empacotamento Windows e novas suítes gerais de integridade."
+    "version":  "3.3.5",
+    "page":  "https://github.com/denilsonbslv/reframedesk-releases/releases/tag/v3.3.5",
+    "download":  "https://github.com/denilsonbslv/reframedesk-releases/releases/download/v3.3.5/ReframeDesk-Setup-3.3.5.exe",
+    "sha256":  "14cff4af30ee2c93ad80ff742f295d15548af01656f80437255d755f94057338",
+    "size":  195509133,
+    "notes":  "Interpolação bilinear 4:2:0 padrão em SuperView/HyperView, coordenador de processamento FFmpeg/IA, armazenamento local com cache persistente de sinais, índice GoPro Cloud e correções no editor."
 }
